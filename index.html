@@ -1,0 +1,1610 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAHINI Consulting Services Private Limited | Compliance | Payroll | Staffing</title>
+  <meta name="description" content="VAHINI Consulting Services Private Limited (VCSPL) empowers businesses across India with PAN India statutory compliance, labour law advisory, payroll management, and workforce solutions." />
+  <meta property="og:title" content="VAHINI Consulting Services | Compliance, Payroll & Staffing in India" />
+  <meta property="og:description" content="Simplifying Compliance. Empowering Businesses. Strengthening Workforce Management across India." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317184E'/%3E%3Cpath d='M16 18L32 48L48 18' stroke='%2343C5A5' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M25 18L32 32L39 18' stroke='%2379D5E8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            vahini: {
+              navy: '#17184E',
+              navyLight: '#22246B',
+              blue: '#2476B9',
+              teal: '#43C5A5',
+              sky: '#79D5E8',
+              emerald: '#238C68',
+              bg: '#F5F8FC'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- JSON-LD Structured Data (Organization & ProfessionalService) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "VAHINI Consulting Services Private Limited",
+        "alternateName": "VCSPL",
+        "description": "PAN India Labour Law Compliance, Payroll Management, and Staffing Solutions consulting firm.",
+        "areaServed": "IN",
+        "knowsAbout": ["Labour Law Compliance", "Payroll Management", "EPF & ESIC", "Factory Compliance", "CLRA Compliance", "Workforce Solutions"]
+      },
+      {
+        "@type": "ProfessionalService",
+        "name": "VAHINI Consulting Services Private Limited",
+        "serviceType": ["Statutory Compliance Management", "Payroll Outsourcing & Audit", "Staffing & Workforce Solutions"],
+        "areaServed": {
+          "@type": "Country",
+          "name": "India"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #F5F8FC;
+      color: #17184E;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+    /* Subtle animated network lines for Hero */
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -40;
+      }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-dash {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 2.6s linear infinite;
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    .animate-float-delay {
+      animation: floatSlow 5s ease-in-out 1.5s infinite;
+    }
+    /* Dropdown hover bridge */
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .nav-dropdown-menu {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    /* Fade transition for page routing */
+    .page-enter {
+      animation: fadeIn 0.3s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #F5F8FC; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+  </style>
+</head>
+<body class="antialiased selection:bg-vahini-teal/25 selection:text-vahini-navy min-h-screen flex flex-col">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Custom SVG Logo Mark & Wordmark -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="VAHINI Home">
+          <div class="w-10 h-10 rounded-xl bg-vahini-navy flex items-center justify-center shadow-md shadow-vahini-navy/15 group-hover:bg-vahini-navyLight transition-colors">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 16L32 49L50 16" stroke="#43C5A5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M24 16L32 32L40 16" stroke="#79D5E8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-xl tracking-tight text-vahini-navy">VAHINI</span>
+            <span class="block text-[10px] font-semibold uppercase tracking-[0.14em] text-vahini-blue">Compliance · Payroll · Staffing</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-1" aria-label="Main Navigation">
+          <a href="#home" data-nav="home" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg transition-colors">Home</a>
+          <a href="#about" data-nav="about" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg transition-colors">About Us</a>
+
+          <!-- Services Dropdown -->
+          <div class="relative nav-dropdown">
+            <a href="#services/compliance" data-nav="services" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg inline-flex items-center gap-1 transition-colors">
+              Services
+              <svg class="w-3.5 h-3.5 opacity-70" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </a>
+            <div class="nav-dropdown-menu absolute left-0 top-full pt-2 w-72 z-50">
+              <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-2">
+                <a href="#services/compliance" class="block p-3 rounded-xl hover:bg-vahini-bg transition-colors">
+                  <div class="text-sm font-semibold text-vahini-navy">Compliance Management</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Labour Law, Factory, EPF, ESIC, CLRA & more</div>
+                </a>
+                <a href="#services/payroll" class="block p-3 rounded-xl hover:bg-vahini-bg transition-colors">
+                  <div class="text-sm font-semibold text-vahini-navy">Payroll Management</div>
+                  <div class="text-xs text-slate-500 mt-0.5">End-to-end processing, audits & statutory MIS</div>
+                </a>
+                <a href="#services/staffing" class="block p-3 rounded-xl hover:bg-vahini-bg transition-colors">
+                  <div class="text-sm font-semibold text-vahini-navy">Staffing & Workforce Solutions</div>
+                  <div class="text-xs text-slate-500 mt-0.5">Permanent, contract & workforce administration</div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Industries Dropdown -->
+          <div class="relative nav-dropdown">
+            <a href="#industries" data-nav="industries" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg inline-flex items-center gap-1 transition-colors">
+              Industries
+              <svg class="w-3.5 h-3.5 opacity-70" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </a>
+            <div class="nav-dropdown-menu absolute left-0 top-full pt-2 w-[30rem] z-50">
+              <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-3 grid grid-cols-2 gap-1" id="nav-industries-menu"></div>
+            </div>
+          </div>
+
+          <a href="#experience" data-nav="experience" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg transition-colors">Our Experience</a>
+
+          <!-- Insights Dropdown -->
+          <div class="relative nav-dropdown">
+            <a href="#insights" data-nav="insights" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg inline-flex items-center gap-1 transition-colors">
+              Insights
+              <svg class="w-3.5 h-3.5 opacity-70" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </a>
+            <div class="nav-dropdown-menu absolute right-0 top-full pt-2 w-56 z-50">
+              <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-2">
+                <a href="#insights/Blogs" class="block px-3 py-2 text-sm text-slate-700 hover:bg-vahini-bg hover:text-vahini-blue rounded-lg">Blogs</a>
+                <a href="#insights/Compliance Updates" class="block px-3 py-2 text-sm text-slate-700 hover:bg-vahini-bg hover:text-vahini-blue rounded-lg">Compliance Updates</a>
+                <a href="#insights/Checklists" class="block px-3 py-2 text-sm text-slate-700 hover:bg-vahini-bg hover:text-vahini-blue rounded-lg">Checklists</a>
+                <a href="#insights/Payroll Guides" class="block px-3 py-2 text-sm text-slate-700 hover:bg-vahini-bg hover:text-vahini-blue rounded-lg">Payroll Guides</a>
+                <a href="#insights/FAQs" class="block px-3 py-2 text-sm text-slate-700 hover:bg-vahini-bg hover:text-vahini-blue rounded-lg">FAQs</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#careers" data-nav="careers" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg transition-colors">Careers</a>
+          <a href="#contact" data-nav="contact" class="nav-link px-3 py-2 text-sm font-medium text-slate-700 hover:text-vahini-blue rounded-lg transition-colors">Contact Us</a>
+        </nav>
+
+        <!-- Header CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact/consultation" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-vahini-teal text-vahini-navy font-semibold text-sm hover:bg-vahini-emerald hover:text-white transition-all shadow-sm">
+            Request a Consultation
+          </a>
+          <button id="mobile-menu-btn" type="button" class="xl:hidden p-2.5 rounded-xl border border-slate-200 text-vahini-navy hover:bg-slate-50" aria-label="Open Navigation Menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 max-h-[80vh] overflow-y-auto shadow-lg">
+      <a href="#home" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">Home</a>
+      <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">About Us</a>
+      <div class="px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400">Services</div>
+      <a href="#services/compliance" class="mobile-link block pl-6 pr-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-vahini-bg">Compliance Management</a>
+      <a href="#services/payroll" class="mobile-link block pl-6 pr-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-vahini-bg">Payroll Management</a>
+      <a href="#services/staffing" class="mobile-link block pl-6 pr-3 py-2 rounded-lg text-sm text-slate-700 hover:bg-vahini-bg">Staffing & Workforce Solutions</a>
+      <a href="#industries" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">Industries</a>
+      <a href="#experience" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">Our Experience</a>
+      <a href="#insights" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">Insights & Resources</a>
+      <a href="#careers" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">Careers</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-vahini-navy hover:bg-vahini-bg">Contact Us</a>
+      <div class="pt-3">
+        <a href="#contact/consultation" class="mobile-link block w-full text-center px-5 py-3 rounded-xl bg-vahini-navy text-white font-semibold text-sm hover:bg-vahini-blue">Request a Consultation</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Content Container -->
+  <main id="app" class="flex-1"></main>
+
+  <!-- Brand Message Band -->
+  <section class="bg-gradient-to-r from-vahini-navy via-vahini-navyLight to-vahini-blue text-white py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-6 text-center lg:text-left">
+      <div>
+        <p class="text-xs uppercase tracking-[0.2em] text-vahini-sky font-semibold mb-1">VAHINI Consulting Services Private Limited</p>
+        <h2 class="text-xl sm:text-2xl font-display font-bold leading-snug">
+          “VAHINI – Simplifying Compliance. Empowering Businesses. Strengthening Workforce Management.”
+        </h2>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3 shrink-0">
+        <a href="#contact/consultation" class="px-6 py-3 rounded-xl bg-vahini-teal text-vahini-navy font-semibold text-sm hover:bg-white transition-colors">Schedule a Consultation</a>
+        <a href="#contact" class="px-6 py-3 rounded-xl border border-white/30 text-white font-semibold text-sm hover:bg-white/10 transition-colors">Talk to Our Experts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-vahini-navy text-slate-300 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div>
+          <a href="#home" class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center border border-white/15">
+              <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14 16L32 49L50 16" stroke="#43C5A5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M24 16L32 32L40 16" stroke="#79D5E8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="block font-display font-extrabold text-xl text-white tracking-tight">VAHINI</span>
+              <span class="block text-[10px] font-semibold uppercase tracking-[0.14em] text-vahini-sky">Compliance | Payroll | Staffing</span>
+            </div>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            VAHINI Consulting Services Private Limited (VCSPL) provides structured PAN India statutory compliance, payroll management, and workforce solutions tailored for corporate establishments.
+          </p>
+          <a href="#contact" class="inline-flex items-center gap-2 text-sm text-vahini-teal hover:text-vahini-sky transition-colors font-medium">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            Connect on LinkedIn
+          </a>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#about" class="hover:text-vahini-teal transition-colors">About Us</a></li>
+            <li><a href="#services/compliance" class="hover:text-vahini-teal transition-colors">Services</a></li>
+            <li><a href="#industries" class="hover:text-vahini-teal transition-colors">Industries</a></li>
+            <li><a href="#experience" class="hover:text-vahini-teal transition-colors">Our Experience</a></li>
+            <li><a href="#insights" class="hover:text-vahini-teal transition-colors">Insights & Resources</a></li>
+            <li><a href="#careers" class="hover:text-vahini-teal transition-colors">Careers</a></li>
+            <li><a href="#contact" class="hover:text-vahini-teal transition-colors">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Services</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#services/compliance" class="hover:text-vahini-teal transition-colors">Labour Law Compliance</a></li>
+            <li><a href="#services/payroll" class="hover:text-vahini-teal transition-colors">Payroll Management</a></li>
+            <li><a href="#services/payroll" class="hover:text-vahini-teal transition-colors">Payroll Audit</a></li>
+            <li><a href="#services/compliance" class="hover:text-vahini-teal transition-colors">Factory Compliance</a></li>
+            <li><a href="#services/staffing" class="hover:text-vahini-teal transition-colors">Staffing Solutions</a></li>
+            <li><a href="#services/compliance" class="hover:text-vahini-teal transition-colors">Contract Labour Compliance</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details (Verified Placeholder-Safe) -->
+        <div>
+          <h3 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Corporate Desk</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-vahini-teal mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>Kolkata, West Bengal, India <br/><span class="text-xs text-slate-500">(Registered/corporate office address to be updated once verified)</span></span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-vahini-teal mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>Business email available on verification</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-vahini-teal mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <span>Direct consultation line to be published upon verification</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Legal Row -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 VAHINI Consulting Services Private Limited. All rights reserved.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="#legal/privacy" class="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="#legal/terms" class="hover:text-white transition-colors">Terms & Conditions</a>
+          <a href="#legal/disclaimer" class="hover:text-white transition-colors">Disclaimer</a>
+          <a href="#legal/cookies" class="hover:text-white transition-colors">Cookie Policy</a>
+        </div>
+      </div>
+      <p class="mt-4 text-[11px] text-slate-500 text-center sm:text-left leading-relaxed">
+        Disclaimer: All labour law and statutory compliance information presented on this website is for general corporate awareness and is subject to applicable central/state legislation, official government notifications, and each organisation’s specific circumstances. Client engagements listed under Our Experience are supplied experience credentials and do not imply endorsement.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container (No alert()) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Interactive Checklist / Article Modal -->
+  <div id="modal-overlay" class="hidden fixed inset-0 z-[90] bg-vahini-navy/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-8 relative">
+      <button id="modal-close" class="absolute top-4 right-4 p-2 rounded-lg text-slate-400 hover:text-vahini-navy hover:bg-slate-100" aria-label="Close modal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Application Data & SPA Router Script -->
+  <script>
+    // =========================================================================
+    // DATA LAYER (Strictly aligned with user brief — zero fabricated facts)
+    // =========================================================================
+    const SERVICES_DATA = {
+      compliance: {
+        id: 'compliance',
+        title: 'Compliance Management',
+        shortDesc: 'End-to-end PAN India statutory compliance, factory compliance, labour law advisory, and audit governance.',
+        note: 'All compliance guidance is delivered in line with enacted central and state legislation and official notifications.',
+        items: [
+          'Labour Law Compliance',
+          'Factory Compliance',
+          'PAN India Statutory Compliance',
+          'EPF Compliance',
+          'ESIC Compliance',
+          'Professional Tax Compliance',
+          'Labour Welfare Fund Compliance',
+          'Contract Labour (CLRA) Compliance',
+          'Shops & Establishment Compliance',
+          'Minimum Wages and Wage Code Compliance',
+          'Vendor and Contractor Compliance Audit',
+          'Compliance Due Diligence',
+          'HR Compliance Framework',
+          'Labour Law Advisory',
+          'Government Department Liaison',
+          'Compliance Management System Implementation'
+        ],
+        homeList: [
+          'Labour Law Compliance', 'Factory Compliance', 'PAN India Statutory Compliance',
+          'EPF Compliance', 'ESIC Compliance', 'Professional Tax',
+          'Labour Welfare Fund', 'CLRA Compliance', 'Shops & Establishment Compliance',
+          'Minimum Wages Compliance', 'Wage Code Advisory', 'Statutory Registers and Returns',
+          'Labour Law Advisory', 'Government Department Liaison', 'Compliance Due Diligence'
+        ],
+        overview: 'Our Compliance Management practice helps manufacturing facilities, corporate offices, and multi-location enterprises maintain structured, audit-ready adherence to Indian labour and statutory laws.',
+        scope: [
+          'Applicability mapping across central and state labour enactments.',
+          'Preparation and maintenance of statutory registers, records, and periodic returns.',
+          'EPF, ESIC, Professional Tax, and Labour Welfare Fund remittance coordination.',
+          'CLRA licensing, contractor documentation, and vendor compliance audits.',
+          'Support during departmental inspections and regulatory liaison.'
+        ],
+        deliverables: [
+          'Monthly Statutory Compliance Calendar & Tracker',
+          'State-wise Statutory Returns & Challan Repositories',
+          'Gap Analysis & Risk Mitigation Reports',
+          'Vendor & Contractor Audit Scorecards',
+          'Management Compliance Dashboards'
+        ],
+        benefits: [
+          'Reduced regulatory exposure across multi-state operations',
+          'Structured documentation and clear audit trails',
+          'Proactive identification of compliance gaps',
+          'Dedicated advisory support for evolving statutory notifications'
+        ],
+        faqs: [
+          { q: 'Do you support multi-state statutory compliance across India?', a: 'Yes, VAHINI provides PAN India statutory compliance support tailored to applicable state-specific acts, rules, and minimum wage notifications.' },
+          { q: 'Are pending Labour Codes treated as enacted law?', a: 'No. We clearly distinguish between currently enacted statutory provisions and proposed or pending legal frameworks.' },
+          { q: 'Can you audit third-party manpower vendors?', a: 'Yes, we conduct structured contractor and vendor compliance audits covering EPF, ESIC, wage disbursement, and CLRA documentation.' }
+        ]
+      },
+      payroll: {
+        id: 'payroll',
+        title: 'Payroll Management',
+        shortDesc: 'Accurate end-to-end payroll processing, statutory deductions, payroll audits, reconciliation, and MIS reporting.',
+        note: 'Sensitive employee and payroll records are handled strictly under confidentiality and controlled workflows.',
+        items: [
+          'Payroll Processing',
+          'Payroll Compliance',
+          'Payroll Audit',
+          'Salary Structuring',
+          'Employee Benefits Administration',
+          'Payroll MIS and Reporting',
+          'Payroll Reconciliation',
+          'Full & Final Settlement'
+        ],
+        homeList: [
+          'End-to-End Payroll Processing', 'Payroll Compliance', 'Payroll Audit',
+          'Salary Structuring', 'Employee Benefits Administration', 'Tax and Statutory Deductions',
+          'Full & Final Settlement', 'Payroll Reconciliation', 'Attendance and Leave Integration',
+          'Payroll MIS and Reporting'
+        ],
+        overview: 'We manage payroll operations with structured validation checks, statutory alignment, and transparent reconciliation—enabling HR and finance teams to focus on strategic priorities.',
+        scope: [
+          'Monthly input validation, attendance/leave integration, and gross-to-net processing.',
+          'Statutory deduction calculations including EPF, ESIC, PT, LWF, and TDS coordination.',
+          'Full & Final settlement computation and off-cycle payout checks.',
+          'Independent payroll audits and variance reconciliation.'
+        ],
+        deliverables: [
+          'Validated Payroll Register & Bank Advice Files',
+          'Statutory Deduction Schedules & Reconciliation Sheets',
+          'Employee Payslips & Tax Summary Statements',
+          'Executive Payroll MIS & Cost-Centre Reports',
+          'Audit Findings & Process Improvement Recommendations'
+        ],
+        benefits: [
+          'Improved payroll accuracy and governance',
+          'Consistent alignment between HR inputs, finance ledgers, and statutory filings',
+          'Timely resolution of employee payroll queries',
+          'Audit-ready documentation for internal and external reviewers'
+        ],
+        faqs: [
+          { q: 'Can VAHINI conduct an independent payroll audit without replacing our current software?', a: 'Yes, our Payroll Audit service operates independently to review calculations, statutory deductions, reconciliations, and documentation.' },
+          { q: 'Do you assist with salary structuring?', a: 'Yes, we advise on compliant salary structures aligned with applicable wage and statutory rules.' }
+        ]
+      },
+      staffing: {
+        id: 'staffing',
+        title: 'Staffing & Workforce Solutions',
+        shortDesc: 'Flexible workforce administration, contract labour governance, and staffing solutions aligned with operational needs.',
+        note: 'Important: Staffing services are presented as service offerings subject to the company’s actual operational capabilities and applicable statutory requirements.',
+        items: [
+          'Permanent Staffing',
+          'Contract Staffing',
+          'Temporary Staffing',
+          'Workforce Management',
+          'Manpower Planning',
+          'Contract Labour Administration'
+        ],
+        homeList: [
+          'Permanent Staffing', 'Contract Staffing', 'Temporary Staffing',
+          'Workforce Management', 'Contract Labour Administration', 'Manpower Planning',
+          'Vendor Workforce Compliance', 'Employee Onboarding Support', 'Workforce Documentation'
+        ],
+        overview: 'Our Workforce Solutions support organisations in structuring compliant hiring, onboarding, documentation, and contract labour administration across corporate and industrial setups.',
+        scope: [
+          'Support for permanent, contract, and temporary staffing requirements.',
+          'Employee onboarding coordination and workforce documentation.',
+          'Contract labour administration and vendor workforce compliance oversight.',
+          'Manpower planning inputs aligned with operational schedules.'
+        ],
+        deliverables: [
+          'Role Requirement & Onboarding Checklists',
+          'Workforce Documentation Files',
+          'Contractor Compliance Tracking Matrices',
+          'Periodic Headcount & Administration Summaries'
+        ],
+        benefits: [
+          'Streamlined workforce administration under one governance roof',
+          'Better documentation consistency across permanent and contract staff',
+          'Reduced administrative burden for plant and HR teams',
+          'Coordinated compliance alignment from day one of onboarding'
+        ],
+        faqs: [
+          { q: 'Are staffing engagements aligned with statutory compliance?', a: 'Yes, our integrated model ensures workforce documentation and contract labour administration align with applicable statutory obligations.' },
+          { q: 'How do we discuss a specific staffing requirement?', a: 'Use the Staffing Requirement Enquiry tab on our Contact page to share role categories, locations, and timelines.' }
+        ]
+      }
+    };
+
+    const INDUSTRIES_DATA = [
+      { id: 'manufacturing', name: 'Manufacturing', desc: 'Factory compliance, shift/overtime governance, CLRA, and multi-unit payroll administration.', focus: 'Factories Act, CLRA, Minimum Wages, EPF/ESIC, Safety & Statutory Registers', services: ['compliance', 'payroll', 'staffing'] },
+      { id: 'defence', name: 'Defence', desc: 'Structured factory and contract workforce compliance for high-accountability defence establishments.', focus: 'Direct & Contract Labour Compliance, Contractor Audits, Statutory Governance', services: ['compliance', 'payroll'] },
+      { id: 'shipbuilding', name: 'Shipbuilding', desc: 'Complex contract labour management and statutory oversight for large-scale shipyard operations.', focus: 'CLRA Licensing, Vendor Audits, Wage Verification, Factory Returns', services: ['compliance', 'staffing'] },
+      { id: 'it', name: 'Information Technology', desc: 'Multi-state Shops & Establishment compliance, accurate payroll processing, and benefits governance.', focus: 'Shops & Establishment, PAN India Payroll, Tax Deductions, Hybrid Policy Alignment', services: ['payroll', 'compliance'] },
+      { id: 'staffing', name: 'Staffing & Workforce Management', desc: 'High-volume payroll compliance, distributed employee records, and audit-ready reconciliations.', focus: 'PAN India Payroll Audits, EPF/ESIC Reconciliation, Distributed Onboarding', services: ['payroll', 'compliance', 'staffing'] },
+      { id: 'pharma', name: 'Pharmaceuticals', desc: 'Field-force and plant compliance governance with structured vendor and payroll audits.', focus: 'Multi-State Statutory Compliance, Vendor Audits, Sales Force Payroll', services: ['compliance', 'payroll'] },
+      { id: 'healthcare', name: 'Healthcare', desc: 'Shift-based payroll accuracy, statutory registers, and workforce compliance for clinical operations.', focus: 'Minimum Wages, Shops & Establishment, Attendance Integration, EPF/ESIC', services: ['payroll', 'compliance', 'staffing'] },
+      { id: 'apparel', name: 'Apparel & Textile', desc: 'PAN India payroll processing and statutory compliance for manufacturing and retail apparel teams.', focus: 'Factory & Retail Compliance, Wage Compliance, Contract Labour Registers', services: ['compliance', 'payroll'] },
+      { id: 'bfsi', name: 'Banking & Financial Services (NBFC)', desc: 'Governance-led PAN India payroll compliance for distributed branch and corporate workforces.', focus: 'Multi-State Payroll Compliance, PT/LWF Returns, Audit Trails', services: ['payroll', 'compliance'] },
+      { id: 'engineering', name: 'Engineering & Infrastructure', desc: 'Site-level contractor compliance, CLRA oversight, and structured workforce administration.', focus: 'CLRA Compliance, Principal Employer Audits, Project Workforce Records', services: ['compliance', 'staffing', 'payroll'] }
+    ];
+
+    const EXPERIENCE_DATA = [
+      { client: 'Larsen & Toubro – Defence & Shipbuilding', category: 'Manufacturing/Defence', scope: 'Factory and Labour Law Compliance', scale: '1,500+ direct employees & 7,000+ contract labourers', detail: 'Structured factory compliance and contract labour governance supporting complex shipyard and defence operations.' },
+      { client: 'Novo Nordisk', category: 'BFSI/Pharma/Apparel', scope: 'PAN India Statutory Compliance & Audits', scale: '700+ employee payroll audit & 10+ manpower vendor audits', detail: 'Comprehensive statutory compliance management, payroll audit governance, and third-party manpower vendor audits.' },
+      { client: 'Dexian', category: 'Staffing/Platform', scope: 'Payroll and Statutory Compliance', scale: '1,000+ employees', detail: 'End-to-end payroll and statutory compliance management with regulatory governance support to management.' },
+      { client: 'Awign', category: 'Staffing/Platform', scope: 'PAN India Payroll Audit & Statutory Compliance', scale: '~3,000 employees', detail: 'PAN India payroll audit and multi-state statutory compliance oversight across a distributed workforce.' },
+      { client: 'Lendingkart', category: 'BFSI/Pharma/Apparel', scope: 'PAN India Payroll Compliance', scale: '~3,000 employees', detail: 'Structured PAN India payroll compliance supporting multi-location financial services operations.' },
+      { client: 'Cronus Ajuba / Corinis IT', category: 'IT/Tech', scope: 'Payroll and Compliance Management', scale: '~7,500 employees', detail: 'Large-scale payroll processing and statutory compliance management for enterprise IT/BPM operations.' },
+      { client: 'Postman', category: 'IT/Tech', scope: 'Payroll and Statutory Compliance', scale: '250+ employees', detail: 'Payroll processing and statutory compliance governance for a fast-growing technology establishment.' },
+      { client: 'Powerplay', category: 'IT/Tech', scope: 'Payroll Processing and Compliance', scale: '200+ employees', detail: 'Accurate monthly payroll processing and statutory compliance alignment for growing operational teams.' },
+      { client: 'Merigio – Apparel Sector', category: 'BFSI/Pharma/Apparel', scope: 'Payroll Processing & PAN India Statutory Compliance', scale: '300+ employees', detail: 'Integrated payroll processing and multi-state statutory compliance across apparel operations.' }
+    ];
+
+    const ROADMAP_STAGES = [
+      { step: 1, title: 'Initial Compliance Assessment', summary: 'Understanding your entity structure, headcount, state footprint, and applicable statutory enactments.', bullets: ['Entity & location mapping', 'Direct vs contract workforce review', 'Existing licence & registration inventory'] },
+      { step: 2, title: 'Gap Analysis & Risk Identification', summary: 'Structured audit of current registers, filings, payroll deductions, and contractor documentation.', bullets: ['Identification of missing or delayed returns', 'Payroll-to-statutory reconciliation checks', 'Vendor compliance exposure review'] },
+      { step: 3, title: 'Policy & Compliance Framework Development', summary: 'Designing practical, audit-ready SOPs, statutory calendars, and documentation checklists.', bullets: ['Custom compliance calendar by state', 'Vendor onboarding compliance checklist', 'Internal escalation & sign-off matrix'] },
+      { step: 4, title: 'Implementation & Staff Training', summary: 'Rolling out structured workflows alongside practical orientation for HR, finance, and site teams.', bullets: ['Register & template standardisation', 'HR/plant team compliance orientation', 'Smooth transition of monthly filings'] },
+      { step: 5, title: 'Ongoing Monitoring & Compliance Audits', summary: 'Continuous tracking of monthly remittances, return filings, and periodic vendor audits.', bullets: ['Monthly remittance & filing tracking', 'Periodic internal compliance audits', 'Regulatory notification alerts'] },
+      { step: 6, title: 'Continuous Improvement & Transparent Reporting', summary: 'Executive dashboards, audit trails, and ongoing governance refinements as your business scales.', bullets: ['Structured MIS & governance reports', 'Complete digital audit trail', 'Advisory aligned to evolving business footprint'] }
+    ];
+
+    const INSIGHTS_DATA = [
+      { id: 1, type: 'Labour Law Updates', tag: 'Compliance Updates', date: 'Regulatory Brief', title: 'Understanding Principal Employer Obligations Under CLRA', excerpt: 'Key documentation checkpoints for organisations engaging contract labour across manufacturing and corporate sites.', body: 'Principal employers must maintain structured visibility over contractor licences, wage disbursement proofs, and statutory remittances under the Contract Labour (Regulation and Abolition) Act, 1970. Periodic vendor audits help identify documentation gaps early. Note: Always verify against applicable state rules and official government notifications.' },
+      { id: 2, type: 'EPF & ESIC Updates', tag: 'Compliance Updates', date: 'Statutory Note', title: 'Monthly EPF & ESIC Reconciliation Best Practices', excerpt: 'Aligning payroll registers, UAN seeding, and remittance challans to maintain clean statutory audit trails.', body: 'Reconciling gross/basic wages in the monthly payroll register against EPF and ESIC challans prevents variance build-up and simplifies departmental inspections. Teams should maintain archived payment confirmations alongside employee-wise schedules.' },
+      { id: 3, type: 'Payroll Management Articles', tag: 'Payroll Guides', date: 'Guide', title: 'Checklist for Error-Free Full & Final Settlements', excerpt: 'A structured workflow covering leave encashment, notice pay, statutory deductions, and clearance sign-offs.', body: 'Full & Final settlements require coordinated inputs from HR, reporting managers, IT/Admin, and Finance. Standardising cut-off dates and verification checklists helps reduce settlement delays and ensures accurate tax and statutory deductions.' },
+      { id: 4, type: 'Minimum Wages Notifications', tag: 'Compliance Updates', date: 'State Advisory', title: 'Tracking Semi-Annual Minimum Wage Revisions Across States', excerpt: 'Why multi-state employers benefit from centralised tracking of VDA revisions and skill classifications.', body: 'Many Indian states revise Variable Dearness Allowance (VDA) and minimum wage rates periodically. Multi-location organisations should map employee skill categories accurately against current official state gazette notifications.' },
+      { id: 5, type: 'HR Compliance Best Practices', tag: 'Checklists', date: 'Checklist', title: 'PAN India Monthly Statutory Compliance Checklist', excerpt: 'Interactive checklist covering EPF, ESIC, PT, LWF, Shops & Establishment, and CLRA essentials.', body: 'Use this practical overview during monthly close: (1) Validate new joiners & exits, (2) Verify applicable minimum wages, (3) Reconcile EPF/ESIC/PT/LWF deductions, (4) Archive challans & acknowledgements, (5) Review contractor wage & remittance proofs, (6) Update statutory registers.' },
+      { id: 6, type: 'Labour Codes & Regulatory Developments', tag: 'Blogs', date: 'Policy Watch', title: 'Preparing Workplaces for Evolving Labour Code Frameworks', excerpt: 'A pragmatic view on distinguishing currently enacted laws from proposed/pending provisions.', body: 'Important legal note: Organisations must continue complying with currently enacted central and state labour laws until any pending or proposed provisions are formally notified and brought into force by the appropriate government.' }
+    ];
+
+    const FAQS_DATA = [
+      { q: 'Are pending or proposed labour law provisions treated as enacted law in your advisories?', a: 'No. All VAHINI advisories strictly distinguish between currently enacted legislation and proposed or pending legal provisions.' },
+      { q: 'Does VAHINI cover multi-state operations across India?', a: 'Yes, we support organisations operating across multiple Indian states with state-specific statutory mapping and compliance calendars.' },
+      { q: 'Can we share sensitive employee payroll data through this website?', a: 'No. Please do not submit sensitive employee or payroll data through public web forms. Secure channels are established only after formal engagement.' }
+    ];
+
+    // =========================================================================
+    // UTILITY HELPERS
+    // =========================================================================
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const colorClass = type === 'error'
+        ? 'bg-red-600 text-white'
+        : 'bg-vahini-navy text-white border border-vahini-teal/40';
+      el.className = `${colorClass} pointer-events-auto rounded-xl px-4 py-3 shadow-xl text-sm font-medium flex items-center gap-2.5 page-enter`;
+      el.innerHTML = `<span class="w-2 h-2 rounded-full ${type === 'error' ? 'bg-white' : 'bg-vahini-teal'} shrink-0"></span><span>${message}</span>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => el.remove(), 300);
+      }, 4000);
+    }
+
+    function openModal(html) {
+      document.getElementById('modal-content').innerHTML = html;
+      document.getElementById('modal-overlay').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal-overlay').classList.add('hidden');
+    }
+
+    document.getElementById('modal-close').addEventListener('click', closeModal);
+    document.getElementById('modal-overlay').addEventListener('click', (e) => {
+      if (e.target.id === 'modal-overlay') closeModal();
+    });
+
+    // Populate Industries Dropdown
+    const navIndMenu = document.getElementById('nav-industries-menu');
+    navIndMenu.innerHTML = INDUSTRIES_DATA.map(ind => `
+      <a href="#industries/${ind.id}" class="px-3 py-2 text-xs font-medium text-slate-700 hover:bg-vahini-bg hover:text-vahini-blue rounded-lg transition-colors truncate">${ind.name}</a>
+    `).join('');
+
+    // Mobile Drawer Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
+
+    // =========================================================================
+    // PAGE RENDERERS
+    // =========================================================================
+
+    function renderHome() {
+      return `
+      <div class="page-enter">
+        <!-- Section A: Hero Banner -->
+        <section class="relative overflow-hidden bg-gradient-to-br from-vahini-navy via-[#1b1d5e] to-[#123866] text-white">
+          <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#79D5E8 1px, transparent 1px); background-size: 28px 28px;"></div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-vahini-sky text-xs font-semibold tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-vahini-teal"></span>
+                PAN India · Compliance | Payroll | Staffing
+              </div>
+              <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-display font-extrabold leading-[1.12] tracking-tight mb-6">
+                Your Trusted Partner in Compliance, Payroll & Workforce Solutions
+              </h1>
+              <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl mb-8">
+                Empowering businesses across India with reliable statutory compliance, accurate payroll management, labour law advisory and workforce solutions. We simplify complexities, minimise regulatory risks and help organisations focus on growth.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <a href="#contact/consultation" class="px-7 py-3.5 rounded-xl bg-vahini-teal text-vahini-navy font-semibold text-sm hover:bg-vahini-sky transition-all shadow-lg shadow-vahini-teal/20">
+                  Schedule a Consultation
+                </a>
+                <a href="#services/compliance" class="px-7 py-3.5 rounded-xl border border-white/30 bg-white/5 text-white font-semibold text-sm hover:bg-white/15 transition-all">
+                  Explore Our Services
+                </a>
+              </div>
+              <div class="mt-10 pt-8 border-t border-white/15 grid grid-cols-3 gap-6 max-w-lg">
+                <div>
+                  <div class="text-2xl sm:text-3xl font-display font-bold text-vahini-teal">15+</div>
+                  <div class="text-xs text-slate-300 mt-1">Years Combined Founders’ Experience</div>
+                </div>
+                <div>
+                  <div class="text-2xl sm:text-3xl font-display font-bold text-vahini-sky">PAN India</div>
+                  <div class="text-xs text-slate-300 mt-1">Multi-State Statutory Support</div>
+                </div>
+                <div>
+                  <div class="text-2xl sm:text-3xl font-display font-bold text-white">3 Pillars</div>
+                  <div class="text-xs text-slate-300 mt-1">Compliance, Payroll & Staffing</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subtle Animated SVG Geometric Network -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-full max-w-md aspect-square flex items-center justify-center">
+                <svg viewBox="0 0 400 400" class="w-full h-full drop-shadow-2xl" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#43C5A5" stop-opacity="0.5"/>
+                      <stop offset="100%" stop-color="#79D5E8" stop-opacity="0.15"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Outer rings -->
+                  <circle cx="200" cy="200" r="155" stroke="url(#ringGrad)" stroke-width="1.5" fill="none"/>
+                  <circle cx="200" cy="200" r="108" stroke="#79D5E8" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 6" fill="none"/>
+                  <!-- Connecting Animated Lines -->
+                  <line x1="200" y1="200" x2="200" y2="62" stroke="#43C5A5" stroke-width="2" class="animate-dash"/>
+                  <line x1="200" y1="200" x2="82" y2="275" stroke="#79D5E8" stroke-width="2" class="animate-dash"/>
+                  <line x1="200" y1="200" x2="318" y2="275" stroke="#43C5A5" stroke-width="2" class="animate-dash"/>
+                  <line x1="200" y1="62" x2="82" y2="275" stroke="#79D5E8" stroke-opacity="0.35" stroke-width="1.2"/>
+                  <line x1="200" y1="62" x2="318" y2="275" stroke="#79D5E8" stroke-opacity="0.35" stroke-width="1.2"/>
+                  <line x1="82" y1="275" x2="318" y2="275" stroke="#79D5E8" stroke-opacity="0.35" stroke-width="1.2"/>
+                  <!-- Center Hub -->
+                  <circle cx="200" cy="200" r="46" fill="#17184E" stroke="#43C5A5" stroke-width="2.5"/>
+                  <text x="200" y="196" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-weight="800" font-size="16">VAHINI</text>
+                  <text x="200" y="213" text-anchor="middle" fill="#79D5E8" font-family="Inter" font-weight="600" font-size="9" letter-spacing="1.5">VCSPL</text>
+                  <!-- Top Node: Compliance -->
+                  <g class="animate-float">
+                    <rect x="128" y="34" width="144" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.96"/>
+                    <text x="200" y="57" text-anchor="middle" fill="#17184E" font-family="Plus Jakarta Sans" font-weight="700" font-size="12">Statutory Compliance</text>
+                    <text x="200" y="73" text-anchor="middle" fill="#2476B9" font-family="Inter" font-weight="500" font-size="9.5">Labour Law · EPF · ESIC · CLRA</text>
+                  </g>
+                  <!-- Bottom Left Node: Payroll -->
+                  <g class="animate-float-delay">
+                    <rect x="16" y="250" width="136" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.96"/>
+                    <text x="84" y="273" text-anchor="middle" fill="#17184E" font-family="Plus Jakarta Sans" font-weight="700" font-size="12">Payroll Management</text>
+                    <text x="84" y="289" text-anchor="middle" fill="#238C68" font-family="Inter" font-weight="500" font-size="9.5">Processing · Audit · MIS</text>
+                  </g>
+                  <!-- Bottom Right Node: Staffing -->
+                  <g class="animate-float">
+                    <rect x="248" y="250" width="136" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.96"/>
+                    <text x="316" y="273" text-anchor="middle" fill="#17184E" font-family="Plus Jakarta Sans" font-weight="700" font-size="12">Workforce Solutions</text>
+                    <text x="316" y="289" text-anchor="middle" fill="#2476B9" font-family="Inter" font-weight="500" font-size="9.5">Staffing · Onboarding · Admin</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section B: Company Introduction -->
+        <section class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5">
+              <span class="text-xs font-bold uppercase tracking-widest text-vahini-blue">About VAHINI</span>
+              <h2 class="text-3xl sm:text-4xl font-display font-bold text-vahini-navy mt-2 mb-5 leading-tight">
+                Building Compliant, Efficient and Future-Ready Workplaces
+              </h2>
+              <p class="text-slate-600 leading-relaxed mb-4">
+                VAHINI Consulting Services Private Limited (VCSPL) was founded by two experienced compliance and payroll specialists with a combined experience of 15+ years.
+              </p>
+              <p class="text-slate-600 leading-relaxed mb-7">
+                We partner with manufacturing facilities, startups, SMEs, MNCs, and large enterprises across India to bring structured governance, clarity, and reliability to statutory compliance, payroll operations, and workforce administration.
+              </p>
+              <a href="#about" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-vahini-navy text-white font-semibold text-sm hover:bg-vahini-blue transition-colors">
+                Know More About VAHINI
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+            </div>
+            <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+              ${[
+                ['Strong Regulatory Understanding', 'Grounded knowledge of Indian central and state statutory labour regulations.'],
+                ['PAN India Capabilities', 'Structured compliance support spanning multiple states and business locations.'],
+                ['Client-Centric Delivery', 'Service frameworks tailored to your industry, headcount, and operational realities.'],
+                ['Payroll Accuracy & Governance', 'Multi-stage validation checks, reconciliations, and clear documentation trails.'],
+                ['Risk Mitigation & Advisory', 'Proactive gap identification and practical guidance aligned with enacted laws.'],
+                ['Dedicated Professional Support', 'Timely communication and accountable single-point coordination for HR & finance teams.']
+              ].map(([t, d]) => `
+                <div class="p-5 rounded-2xl bg-vahini-bg border border-slate-200/80 hover:border-vahini-teal/60 transition-colors">
+                  <div class="w-2.5 h-2.5 rounded-full bg-vahini-teal mb-3"></div>
+                  <h3 class="font-display font-bold text-vahini-navy text-base mb-1.5">${t}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">${d}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- Section C: Core Service Offerings -->
+        <section class="py-20 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+              <span class="text-xs font-bold uppercase tracking-widest text-vahini-blue">Core Service Offerings</span>
+              <h2 class="text-3xl sm:text-4xl font-display font-bold text-vahini-navy mt-2 mb-4">
+                Integrated Solutions Under One Roof
+              </h2>
+              <p class="text-slate-600">Comprehensive statutory compliance, payroll management, and workforce solutions structured for corporate governance.</p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-7">
+              ${['compliance', 'payroll', 'staffing'].map((key, idx) => {
+                const s = SERVICES_DATA[key];
+                const accents = ['bg-vahini-navy', 'bg-vahini-blue', 'bg-vahini-emerald'];
+                return `
+                  <div class="bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-xl transition-all flex flex-col overflow-hidden">
+                    <div class="${accents[idx]} p-6 text-white">
+                      <h3 class="text-xl font-display font-bold">${s.title}</h3>
+                      <p class="text-xs text-white/80 mt-2 leading-relaxed">${s.shortDesc}</p>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                      <ul class="space-y-2 text-sm text-slate-700 mb-6 flex-1">
+                        ${s.homeList.map(item => `
+                          <li class="flex items-start gap-2">
+                            <svg class="w-4 h-4 text-vahini-teal mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            <span>${item}</span>
+                          </li>
+                        `).join('')}
+                      </ul>
+                      ${key === 'staffing' ? `<p class="text-[11px] text-slate-500 italic mb-4 bg-slate-50 p-2.5 rounded-lg border border-slate-200/60">Subject to operational capabilities and applicable statutory requirements.</p>` : ''}
+                      <a href="#services/${key}" class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-vahini-bg text-vahini-navy font-semibold text-sm hover:bg-vahini-navy hover:text-white transition-colors">
+                        Know More
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                      </a>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- Section D: Why Choose VAHINI -->
+        <section class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-vahini-emerald">Why Choose VAHINI</span>
+                <h2 class="text-3xl sm:text-4xl font-display font-bold text-vahini-navy mt-2">
+                  Your Compliance Partner. Your Business Advantage.
+                </h2>
+              </div>
+              <a href="#contact/consultation" class="text-sm font-semibold text-vahini-blue hover:text-vahini-navy inline-flex items-center gap-1">Speak with our founders &rarr;</a>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${[
+                ['01', 'Experienced Professionals', 'Combined 15+ years of founders’ experience in compliance & payroll.'],
+                ['02', 'PAN India Capabilities', 'Multi-state statutory compliance support across India.'],
+                ['03', 'Comprehensive Solutions', 'Compliance, Payroll and Staffing integrated under one roof.'],
+                ['04', 'Regulatory Expertise', 'Strong understanding of applicable Indian labour laws.'],
+                ['05', 'Risk Management', 'Proactive compliance reviews and structured gap identification.'],
+                ['06', 'Client-Centric Approach', 'Solutions customised to organisational requirements.'],
+                ['07', 'Transparent Reporting', 'Structured reporting, audit trails and documentation.'],
+                ['08', 'Reliable Support', 'Professional assistance and timely communication.']
+              ].map(([num, title, desc]) => `
+                <div class="p-6 rounded-2xl bg-vahini-bg/70 border border-slate-200/80 hover:bg-white hover:shadow-md transition-all">
+                  <span class="text-xs font-display font-extrabold text-vahini-teal">${num}</span>
+                  <h3 class="font-display font-bold text-vahini-navy mt-2 mb-1.5 text-base">${title}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">${desc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- Section E: Industry Expertise -->
+        <section class="py-20 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+              <span class="text-xs font-bold uppercase tracking-widest text-vahini-blue">Industry Expertise</span>
+              <h2 class="text-3xl sm:text-4xl font-display font-bold text-vahini-navy mt-2 mb-3">
+                Industry-Focused Solutions. Enterprise-Level Expertise.
+              </h2>
+              <p class="text-slate-600">Sector-specific compliance and payroll governance across ten core industries.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+              ${INDUSTRIES_DATA.map(ind => `
+                <a href="#industries/${ind.id}" class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-vahini-blue hover:shadow-lg transition-all flex flex-col">
+                  <div class="w-9 h-9 rounded-xl bg-vahini-navy/5 text-vahini-blue flex items-center justify-center mb-3 group-hover:bg-vahini-navy group-hover:text-white transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                  </div>
+                  <h3 class="font-display font-bold text-vahini-navy text-sm mb-1.5">${ind.name}</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed flex-1">${ind.desc}</p>
+                  <span class="mt-3 text-xs font-semibold text-vahini-blue group-hover:translate-x-1 transition-transform inline-block">View details &rarr;</span>
+                </a>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- Section F: Our Experience & Client Engagements -->
+        <section class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+              <div class="max-w-2xl">
+                <span class="text-xs font-bold uppercase tracking-widest text-vahini-blue">Our Experience</span>
+                <h2 class="text-3xl sm:text-4xl font-display font-bold text-vahini-navy mt-2">
+                  Trusted to Support Complex Workforce and Compliance Requirements
+                </h2>
+              </div>
+              <a href="#experience" class="px-5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-vahini-navy hover:bg-vahini-navy hover:text-white transition-colors shrink-0">View All Engagements</a>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${EXPERIENCE_DATA.slice(0, 6).map(item => `
+                <div class="p-6 rounded-2xl bg-vahini-bg border border-slate-200/80 flex flex-col">
+                  <span class="inline-block self-start px-2.5 py-1 rounded-full bg-white text-vahini-blue border border-slate-200 text-[11px] font-semibold mb-3">${item.category}</span>
+                  <h3 class="font-display font-bold text-lg text-vahini-navy">${item.client}</h3>
+                  <p class="text-xs font-semibold text-vahini-emerald mt-1">${item.scope}</p>
+                  <p class="text-sm text-slate-700 font-medium mt-3">${item.scale}</p>
+                  <p class="text-xs text-slate-600 mt-2 leading-relaxed flex-1">${item.detail}</p>
+                </div>
+              `).join('')}
+            </div>
+            <div class="mt-6 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+              <strong>Credential Note:</strong> The above engagements are presented as experience credentials supplied by VAHINI Consulting Services Private Limited. They do not imply formal endorsement by the named organisations, and client-name/logo usage is subject to appropriate permissions.
+            </div>
+          </div>
+        </section>
+
+        <!-- Section G: Interactive 6-Stage Compliance Management Roadmap -->
+        <section class="py-20 bg-vahini-navy text-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+              <span class="text-xs font-bold uppercase tracking-widest text-vahini-teal">Methodology</span>
+              <h2 class="text-3xl sm:text-4xl font-display font-bold mt-2 mb-3">
+                Six-Stage Compliance Management Roadmap
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base">Click any stage below to explore how VAHINI establishes structured, audit-ready compliance systems.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mb-8" id="roadmap-tabs">
+              ${ROADMAP_STAGES.map((st, idx) => `
+                <button type="button" data-stage="${idx}" class="roadmap-btn text-left p-4 rounded-2xl border transition-all ${idx === 0 ? 'bg-vahini-teal text-vahini-navy border-vahini-teal font-semibold' : 'bg-white/5 border-white/15 text-slate-200 hover:bg-white/10'}">
+                  <div class="text-xs opacity-75 mb-1">Stage 0${st.step}</div>
+                  <div class="text-xs font-display font-bold leading-snug">${st.title}</div>
+                </button>
+              `).join('')}
+            </div>
+            <div id="roadmap-detail" class="bg-white/10 border border-white/15 rounded-3xl p-6 sm:p-8 backdrop-blur-sm"></div>
+          </div>
+        </section>
+
+        <!-- Section H: Business Impact -->
+        <section class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+              <span class="text-xs font-bold uppercase tracking-widest text-vahini-emerald">Business Impact</span>
+              <h2 class="text-3xl sm:text-4xl font-display font-bold text-vahini-navy mt-2">
+                Reduce Compliance Complexity. Strengthen Business Governance.
+              </h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${[
+                ['Reduced Regulatory Exposure', 'Structured adherence to applicable central and state laws helps minimise compliance blind spots.'],
+                ['Improved Payroll Accuracy', 'Validation checkpoints and reconciliations support consistent, timely payroll outcomes.'],
+                ['Better Workforce Administration', 'Organised onboarding records, registers, and contractor governance simplify operations.'],
+                ['Improved Visibility & Accountability', 'Transparent MIS reporting and audit trails keep leadership informed at every cycle.']
+              ].map(([t, d]) => `
+                <div class="p-6 rounded-2xl border border-slate-200 bg-vahini-bg/60">
+                  <div class="w-10 h-10 rounded-xl bg-vahini-teal/20 text-vahini-emerald flex items-center justify-center mb-4">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <h3 class="font-display font-bold text-vahini-navy mb-2">${t}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">${d}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- Section I: Lead Generation CTA -->
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-lg border border-slate-200/80 text-center">
+              <h2 class="text-2xl sm:text-4xl font-display font-bold text-vahini-navy mb-4">Let’s Make Your Organisation Compliance-Ready.</h2>
+              <p class="text-slate-600 max-w-2xl mx-auto mb-8">Whether you manage a manufacturing facility, a multi-location workforce or a growing organisation, VAHINI can help simplify your compliance and payroll requirements.</p>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="#contact/consultation" class="px-7 py-3.5 rounded-xl bg-vahini-navy text-white font-semibold text-sm hover:bg-vahini-blue transition-colors">Request a Consultation</a>
+                <a href="#contact" class="px-7 py-3.5 rounded-xl border border-vahini-navy text-vahini-navy font-semibold text-sm hover:bg-vahini-bg transition-colors">Talk to Our Experts</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section J: Insights & Latest Updates -->
+        <section class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-vahini-blue">Insights & Updates</span>
+                <h2 class="text-3xl font-display font-bold text-vahini-navy mt-2">Latest Regulatory & Payroll Perspectives</h2>
+              </div>
+              <a href="#insights" class="text-sm font-semibold text-vahini-blue hover:text-vahini-navy">Read All Insights &rarr;</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+              ${INSIGHTS_DATA.slice(0, 3).map(art => `
+                <article class="bg-vahini-bg rounded-2xl p-6 border border-slate-200/80 flex flex-col">
+                  <div class="flex items-center justify-between text-xs mb-3">
+                    <span class="font-semibold text-vahini-blue">${art.type}</span>
+                    <span class="text-slate-500">${art.date}</span>
+                  </div>
+                  <h3 class="font-display font-bold text-vahini-navy text-lg mb-2 leading-snug">${art.title}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed flex-1">${art.excerpt}</p>
+                  <button type="button" data-article="${art.id}" class="open-article mt-4 text-left text-sm font-semibold text-vahini-emerald hover:text-vahini-navy">Read brief &rarr;</button>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderAbout() {
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-16">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">About Us</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold max-w-3xl leading-tight">Simplifying Compliance & Payroll Complexities Across India</h1>
+          </div>
+        </section>
+        <section class="py-16 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-7 space-y-6">
+              <div>
+                <h2 class="text-2xl font-display font-bold text-vahini-navy mb-3">Company Overview & Our Story</h2>
+                <p class="text-slate-600 leading-relaxed">
+                  VAHINI Consulting Services Private Limited (VCSPL) is a professional consulting firm specialising in PAN India statutory compliance, payroll management, and workforce solutions. Founded by two experienced compliance and payroll specialists with a combined experience of 15+ years, VAHINI was built to give corporate decision-makers a dependable, transparent, and governance-driven compliance partner.
+                </p>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-6 pt-2">
+                <div class="p-6 rounded-2xl bg-vahini-bg border border-slate-200">
+                  <h3 class="font-display font-bold text-vahini-navy text-lg mb-2">Our Vision</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">To be a trusted corporate partner recognised for simplifying Indian statutory compliance, strengthening payroll governance, and enabling efficient workforce administration.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-vahini-bg border border-slate-200">
+                  <h3 class="font-display font-bold text-vahini-navy text-lg mb-2">Our Mission</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">To deliver accurate, transparent, and client-centric compliance, payroll, and workforce solutions that minimise regulatory exposure and allow organisations to focus on growth.</p>
+                </div>
+              </div>
+              <div>
+                <h2 class="text-2xl font-display font-bold text-vahini-navy mb-3">Leadership & Founders</h2>
+                <p class="text-slate-600 leading-relaxed">
+                  Our leadership team brings together 15+ years of combined hands-on experience across Indian labour law compliance, multi-state payroll processing, contractor audits, and workforce administration—supporting complex establishments across manufacturing, IT, defence, pharma, BFSI, and staffing sectors.
+                </p>
+              </div>
+            </div>
+            <div class="lg:col-span-5 space-y-5">
+              <div class="p-7 rounded-3xl bg-vahini-navy text-white">
+                <h3 class="font-display font-bold text-xl mb-4 text-vahini-teal">Our Core Values</h3>
+                <ul class="space-y-3 text-sm text-slate-200">
+                  <li><strong class="text-white">Integrity & Governance:</strong> Ethical, legislation-aligned advisory with clear audit trails.</li>
+                  <li><strong class="text-white">Accuracy:</strong> Disciplined validation checkpoints across payroll and statutory filings.</li>
+                  <li><strong class="text-white">Transparency:</strong> Structured reporting and honest communication on risks and timelines.</li>
+                  <li><strong class="text-white">Client Partnership:</strong> Customised workflows tailored to each organisation’s scale.</li>
+                </ul>
+              </div>
+              <div class="p-7 rounded-3xl bg-vahini-bg border border-slate-200">
+                <h3 class="font-display font-bold text-lg text-vahini-navy mb-2">Our Approach</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">We follow a structured six-stage methodology from initial compliance assessment and gap analysis through implementation, ongoing monitoring, and continuous transparent reporting.</p>
+                <a href="#contact/consultation" class="inline-flex items-center justify-center w-full py-3 rounded-xl bg-vahini-blue text-white font-semibold text-sm hover:bg-vahini-navy transition-colors">Schedule an Introductory Call</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderServices(activeTab = 'compliance') {
+      const s = SERVICES_DATA[activeTab] || SERVICES_DATA.compliance;
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">Services</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold">${s.title}</h1>
+            <p class="text-slate-300 mt-3 max-w-2xl">${s.shortDesc}</p>
+            <div class="flex flex-wrap gap-2 mt-8">
+              ${['compliance', 'payroll', 'staffing'].map(k => `
+                <a href="#services/${k}" class="px-5 py-2.5 rounded-xl text-sm font-semibold transition-all ${k === activeTab ? 'bg-vahini-teal text-vahini-navy' : 'bg-white/10 text-white hover:bg-white/20'}">${SERVICES_DATA[k].title}</a>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-8 space-y-8">
+              <div class="bg-white p-7 rounded-2xl border border-slate-200">
+                <h2 class="text-xl font-display font-bold text-vahini-navy mb-3">Service Overview</h2>
+                <p class="text-slate-600 leading-relaxed">${s.overview}</p>
+                <p class="mt-3 text-xs text-slate-500 bg-vahini-bg p-3 rounded-lg border border-slate-200/70">${s.note}</p>
+              </div>
+              <div class="bg-white p-7 rounded-2xl border border-slate-200">
+                <h2 class="text-xl font-display font-bold text-vahini-navy mb-4">Dedicated Service Offerings (${s.items.length})</h2>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  ${s.items.map(it => `
+                    <div class="p-3.5 rounded-xl bg-vahini-bg border border-slate-200/70 flex items-center gap-2.5 text-sm font-medium text-vahini-navy">
+                      <span class="w-2 h-2 rounded-full bg-vahini-teal shrink-0"></span>
+                      ${it}
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200">
+                  <h3 class="font-display font-bold text-vahini-navy mb-3">Scope of Service</h3>
+                  <ul class="space-y-2 text-sm text-slate-600">${s.scope.map(x => `<li class="flex gap-2"><span class="text-vahini-blue font-bold">·</span><span>${x}</span></li>`).join('')}</ul>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200">
+                  <h3 class="font-display font-bold text-vahini-navy mb-3">Key Deliverables</h3>
+                  <ul class="space-y-2 text-sm text-slate-600">${s.deliverables.map(x => `<li class="flex gap-2"><span class="text-vahini-teal font-bold">✓</span><span>${x}</span></li>`).join('')}</ul>
+                </div>
+              </div>
+              <div class="bg-white p-7 rounded-2xl border border-slate-200">
+                <h2 class="text-xl font-display font-bold text-vahini-navy mb-4">Frequently Asked Questions</h2>
+                <div class="space-y-4">
+                  ${s.faqs.map(f => `
+                    <div class="border-b border-slate-100 pb-4 last:border-0 last:pb-0">
+                      <h4 class="font-semibold text-vahini-navy text-sm mb-1">${f.q}</h4>
+                      <p class="text-sm text-slate-600">${f.a}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-4 space-y-6">
+              <div class="bg-white p-6 rounded-2xl border border-slate-200">
+                <h3 class="font-display font-bold text-vahini-navy mb-3">Business Benefits</h3>
+                <ul class="space-y-2.5 text-sm text-slate-600">
+                  ${s.benefits.map(b => `<li class="flex items-start gap-2"><svg class="w-4 h-4 text-vahini-emerald mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>${b}</span></li>`).join('')}
+                </ul>
+              </div>
+              <div class="bg-vahini-navy text-white p-7 rounded-2xl">
+                <h3 class="font-display font-bold text-lg mb-2">Need ${s.title}?</h3>
+                <p class="text-sm text-slate-300 mb-5">Request a tailored consultation covering your headcount, locations, and regulatory scope.</p>
+                <a href="#contact/${activeTab === 'payroll' ? 'payroll' : activeTab === 'staffing' ? 'staffing' : 'audit'}" class="block w-full text-center py-3 rounded-xl bg-vahini-teal text-vahini-navy font-semibold text-sm hover:bg-vahini-sky transition-colors">Request Service Enquiry</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderIndustries(selectedId = null) {
+      const selected = INDUSTRIES_DATA.find(i => i.id === selectedId);
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">Industries</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold">${selected ? selected.name : 'Industry-Focused Solutions'}</h1>
+            <p class="text-slate-300 mt-3 max-w-2xl">${selected ? selected.desc : 'Tailored compliance, payroll, and workforce solutions structured for sector-specific regulatory environments across India.'}</p>
+          </div>
+        </section>
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            ${selected ? `
+              <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm mb-12">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+                  <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-vahini-blue">Regulatory Focus Areas</span>
+                    <h2 class="text-2xl font-display font-bold text-vahini-navy mt-1">${selected.name} Governance</h2>
+                  </div>
+                  <a href="#industries" class="text-sm font-semibold text-vahini-blue hover:underline">&larr; All Industries</a>
+                </div>
+                <p class="text-slate-600 mb-6">${selected.focus}</p>
+                <div class="flex flex-wrap gap-3">
+                  ${selected.services.map(sk => `<a href="#services/${sk}" class="px-4 py-2 rounded-xl bg-vahini-bg text-vahini-navy text-sm font-semibold hover:bg-vahini-navy hover:text-white transition-colors">${SERVICES_DATA[sk].title} &rarr;</a>`).join('')}
+                  <a href="#contact/consultation" class="px-5 py-2 rounded-xl bg-vahini-teal text-vahini-navy text-sm font-semibold hover:bg-vahini-emerald hover:text-white transition-colors">Consult for ${selected.name}</a>
+                </div>
+              </div>
+            ` : ''}
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${INDUSTRIES_DATA.map(ind => `
+                <div class="bg-white p-6 rounded-2xl border ${selectedId === ind.id ? 'border-vahini-teal ring-2 ring-vahini-teal/20' : 'border-slate-200'} flex flex-col">
+                  <h3 class="font-display font-bold text-lg text-vahini-navy mb-2">${ind.name}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed mb-3 flex-1">${ind.desc}</p>
+                  <p class="text-xs text-slate-500 bg-vahini-bg p-3 rounded-lg mb-4"><strong>Focus:</strong> ${ind.focus}</p>
+                  <a href="#industries/${ind.id}" class="text-sm font-semibold text-vahini-blue hover:text-vahini-navy">Explore sector &rarr;</a>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderExperience() {
+      const cats = ['All', 'Manufacturing/Defence', 'IT/Tech', 'Staffing/Platform', 'BFSI/Pharma/Apparel'];
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">Our Experience</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold">Client Engagement Credentials</h1>
+            <p class="text-slate-300 mt-3 max-w-2xl">Supporting complex multi-state statutory compliance, payroll audits, and workforce administration across India.</p>
+          </div>
+        </section>
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap gap-2 mb-8" id="exp-filters">
+              ${cats.map((c, i) => `
+                <button type="button" data-cat="${c}" class="exp-filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all ${i === 0 ? 'bg-vahini-navy text-white border-vahini-navy' : 'bg-white text-slate-700 border-slate-200 hover:border-vahini-blue'}">${c}</button>
+              `).join('')}
+            </div>
+            <div id="exp-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            <div class="mt-10 p-5 rounded-2xl bg-white border border-slate-200 text-xs text-slate-600 leading-relaxed">
+              <strong>Important Disclosure:</strong> These engagements represent experience credentials supplied by VAHINI Consulting Services Private Limited. They do not imply endorsement by any named organisation. Client-name and logo usage is subject to appropriate permissions.
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderInsights(filter = 'All') {
+      const tabs = ['All', 'Blogs', 'Compliance Updates', 'Checklists', 'Payroll Guides', 'FAQs'];
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">Insights & Resources</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold">Compliance Knowledge Hub</h1>
+            <p class="text-slate-300 mt-3 max-w-2xl">Labour law updates, EPF & ESIC guidance, payroll guides, checklists, and FAQs. Pending/proposed legal provisions are not presented as enacted law.</p>
+          </div>
+        </section>
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap gap-2 mb-8">
+              ${tabs.map(t => `
+                <a href="#insights/${encodeURIComponent(t)}" class="px-4 py-2 rounded-xl text-sm font-semibold border transition-all ${t === filter ? 'bg-vahini-navy text-white border-vahini-navy' : 'bg-white text-slate-700 border-slate-200 hover:border-vahini-blue'}">${t}</a>
+              `).join('')}
+            </div>
+            ${filter === 'FAQs' ? `
+              <div class="max-w-3xl space-y-4">
+                ${FAQS_DATA.map(f => `
+                  <div class="bg-white p-6 rounded-2xl border border-slate-200">
+                    <h3 class="font-display font-bold text-vahini-navy mb-2">${f.q}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">${f.a}</p>
+                  </div>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                ${INSIGHTS_DATA.filter(i => filter === 'All' || i.tag === filter).map(art => `
+                  <article class="bg-white rounded-2xl p-6 border border-slate-200 flex flex-col">
+                    <div class="flex items-center justify-between text-xs mb-3">
+                      <span class="px-2.5 py-1 rounded-full bg-vahini-bg text-vahini-blue font-semibold">${art.tag}</span>
+                      <span class="text-slate-500">${art.date}</span>
+                    </div>
+                    <h3 class="font-display font-bold text-vahini-navy text-lg mb-2">${art.title}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1">${art.excerpt}</p>
+                    <button type="button" data-article="${art.id}" class="open-article mt-4 text-left text-sm font-semibold text-vahini-emerald hover:text-vahini-navy">${art.tag === 'Checklists' ? 'Preview Interactive Checklist' : 'Read full brief'} &rarr;</button>
+                  </article>
+                `).join('')}
+              </div>
+            `}
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderCareers() {
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">Careers</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold">Join Our Talent Pool</h1>
+            <p class="text-slate-300 mt-3 max-w-2xl">We welcome interest from compliance specialists, payroll analysts, and HR operations professionals across India.</p>
+          </div>
+        </section>
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-5">
+              <div class="bg-white p-7 rounded-2xl border border-slate-200">
+                <h2 class="text-xl font-display font-bold text-vahini-navy mb-2">Current Job Openings</h2>
+                <p class="text-sm text-slate-600 leading-relaxed mb-4">There are no active public job listings displayed at this time. Submit your profile to our general talent pool for future opportunities in Compliance, Payroll, Advisory, and Staffing Operations.</p>
+                <div class="p-4 rounded-xl bg-vahini-bg text-xs text-slate-600 border border-slate-200/70">
+                  <strong>Note:</strong> Resume uploads are validated client-side in this preview environment.
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-7">
+              <form id="career-form" class="bg-white p-7 sm:p-8 rounded-2xl border border-slate-200 space-y-5">
+                <h2 class="text-xl font-display font-bold text-vahini-navy">General Application Form</h2>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                    <input type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Email Address *</label>
+                    <input type="email" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                  </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Department *</label>
+                    <select required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none bg-white">
+                      <option value="">Select Department</option>
+                      <option>Labour Law Compliance</option>
+                      <option>Payroll Operations & Audit</option>
+                      <option>Staffing & Workforce Admin</option>
+                      <option>Business Development</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Resume (PDF/DOC/DOCX) *</label>
+                    <input type="file" accept=".pdf,.doc,.docx" required class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs bg-slate-50" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">Brief Note</label>
+                  <textarea rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" placeholder="Share your key experience area..."></textarea>
+                </div>
+                <button type="submit" class="px-6 py-3 rounded-xl bg-vahini-navy text-white font-semibold text-sm hover:bg-vahini-blue transition-colors">Submit Application</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderContact(activeTab = 'consultation') {
+      const n1 = Math.floor(Math.random() * 5) + 3;
+      const n2 = Math.floor(Math.random() * 4) + 2;
+      const tabLabels = {
+        consultation: 'Consultation Request',
+        general: 'General Enquiry',
+        payroll: 'Payroll Outsourcing Enquiry',
+        audit: 'Compliance Audit Enquiry',
+        staffing: 'Staffing Requirement'
+      };
+      return `
+      <div class="page-enter">
+        <section class="bg-vahini-navy text-white py-14">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-2">Contact Us</p>
+            <h1 class="text-3xl sm:text-5xl font-display font-extrabold">Let’s Discuss Your Requirements</h1>
+            <p class="text-slate-300 mt-3 max-w-2xl">Do not share sensitive employee or payroll records through this public form.</p>
+          </div>
+        </section>
+        <section class="py-16 bg-vahini-bg">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-8">
+              <div class="flex flex-wrap gap-2 mb-5">
+                ${Object.entries(tabLabels).map(([k, label]) => `
+                  <a href="#contact/${k}" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all ${k === activeTab ? 'bg-vahini-navy text-white border-vahini-navy' : 'bg-white text-slate-700 border-slate-200 hover:border-vahini-blue'}">${label}</a>
+                `).join('')}
+              </div>
+
+              <div id="contact-form-wrapper" class="bg-white p-7 sm:p-9 rounded-3xl border border-slate-200 shadow-sm">
+                <h2 class="text-2xl font-display font-bold text-vahini-navy mb-6">${tabLabels[activeTab] || tabLabels.consultation}</h2>
+                <form id="consultation-form" data-expected="${n1 + n2}" data-formtype="${tabLabels[activeTab] || tabLabels.consultation}" class="space-y-4">
+                  <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                      <input name="name" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Designation *</label>
+                      <input name="designation" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                    </div>
+                  </div>
+                  <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Company Name *</label>
+                      <input name="company" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Business Email *</label>
+                      <input name="email" type="email" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                    </div>
+                  </div>
+                  <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Contact Number *</label>
+                      <input name="phone" type="tel" required pattern="[0-9+\\-\\s]{8,15}" placeholder="+91 ..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Industry *</label>
+                      <select name="industry" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-vahini-blue focus:outline-none">
+                        <option value="">Select Industry</option>
+                        ${INDUSTRIES_DATA.map(i => `<option>${i.name}</option>`).join('')}
+                        <option>Other</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="grid sm:grid-cols-3 gap-4">
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Employees *</label>
+                      <select name="employees" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-vahini-blue focus:outline-none">
+                        <option value="">Select Range</option>
+                        <option>1–50</option>
+                        <option>51–250</option>
+                        <option>251–1,000</option>
+                        <option>1,001–5,000</option>
+                        <option>5,000+</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Locations *</label>
+                      <input name="locations" type="text" required placeholder="e.g. Kolkata / 5 states" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Service *</label>
+                      <select name="service" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:ring-2 focus:ring-vahini-blue focus:outline-none">
+                        <option ${activeTab === 'audit' ? 'selected' : ''}>Compliance Management</option>
+                        <option ${activeTab === 'payroll' ? 'selected' : ''}>Payroll Management</option>
+                        <option ${activeTab === 'staffing' ? 'selected' : ''}>Staffing & Workforce</option>
+                        <option>Integrated (All Pillars)</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Brief Requirement *</label>
+                    <textarea name="brief" rows="3" required placeholder="Outline your compliance, payroll, or staffing objectives..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-vahini-blue focus:outline-none"></textarea>
+                  </div>
+                  <div class="grid sm:grid-cols-2 gap-4 items-center bg-vahini-bg p-4 rounded-xl border border-slate-200">
+                    <label class="flex items-start gap-2.5 text-xs text-slate-700 cursor-pointer">
+                      <input type="checkbox" required class="mt-0.5 accent-vahini-teal" />
+                      <span>I agree to the <a href="#legal/privacy" class="text-vahini-blue underline">Privacy Policy</a> and consent to VAHINI contacting me regarding this enquiry.</span>
+                    </label>
+                    <div>
+                      <label class="block text-xs font-semibold text-slate-700 mb-1">Security Check: What is ${n1} + ${n2}? *</label>
+                      <input name="captcha" type="number" required placeholder="Enter sum" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none" />
+                    </div>
+                  </div>
+                  <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-vahini-teal text-vahini-navy font-semibold text-sm hover:bg-vahini-emerald hover:text-white transition-colors shadow-sm">
+                    Submit Enquiry
+                  </button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Contact Info Card -->
+            <div class="lg:col-span-4 space-y-6">
+              <div class="bg-white p-7 rounded-3xl border border-slate-200 space-y-5">
+                <h3 class="font-display font-bold text-xl text-vahini-navy">Corporate Contact Desk</h3>
+                <div class="space-y-4 text-sm text-slate-600">
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Office Location</div>
+                    <p class="mt-1 font-medium text-vahini-navy">Kolkata, West Bengal, India</p>
+                    <p class="text-xs text-slate-500">Full registered/corporate office street address to be published once verified.</p>
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Business Email</div>
+                    <p class="mt-1 text-slate-500 text-xs">Official corporate email ready to be connected once verified.</p>
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Phone & Click-to-Call</div>
+                    <p class="mt-1 text-slate-500 text-xs">Verified business phone number will be enabled here once supplied.</p>
+                  </div>
+                </div>
+                <div class="pt-4 border-t border-slate-100 space-y-2.5">
+                  <button type="button" onclick="showToast('WhatsApp Business hook ready — connect verified number to activate.')" class="w-full py-3 rounded-xl bg-[#25D366]/15 text-[#128C7E] font-semibold text-sm hover:bg-[#25D366]/25 transition-colors">
+                    WhatsApp Business Enquiry
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>`;
+    }
+
+    function renderLegal(type) {
+      const titles = {
+        privacy: 'Privacy Policy',
+        terms: 'Terms & Conditions',
+        disclaimer: 'Legal Disclaimer',
+        cookies: 'Cookie Policy'
+      };
+      const title = titles[type] || 'Legal Information';
+      return `
+      <div class="page-enter py-16 bg-vahini-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-sm space-y-4">
+            <a href="#home" class="text-xs font-semibold text-vahini-blue hover:underline">&larr; Back to Home</a>
+            <h1 class="text-3xl font-display font-bold text-vahini-navy">${title}</h1>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              This page establishes the standard ${title.toLowerCase()} framework for VAHINI Consulting Services Private Limited (VCSPL).
+            </p>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              All statutory compliance, labour law, and payroll information presented on this website is intended strictly for general corporate awareness and is subject to applicable central/state legislation, official government notifications, and each organisation’s specific facts and circumstances. Nothing contained herein guarantees legal immunity or constitutes formal legal advice.
+            </p>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Do not transmit sensitive personal, employee, or payroll data through public website enquiry forms. Formal data-handling terms are executed prior to client onboarding.
+            </p>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    function render404() {
+      return `
+      <div class="page-enter py-24 bg-vahini-bg text-center px-4">
+        <h1 class="text-5xl font-display font-extrabold text-vahini-navy mb-3">404</h1>
+        <p class="text-slate-600 mb-6">The requested page could not be found.</p>
+        <a href="#home" class="px-6 py-3 rounded-xl bg-vahini-navy text-white font-semibold text-sm hover:bg-vahini-blue">Return to Home</a>
+      </div>`;
+    }
+
+    // =========================================================================
+    // ROUTER & DYNAMIC EVENT BINDING
+    // =========================================================================
+    function router() {
+      const rawHash = window.location.hash.replace(/^#/, '') || 'home';
+      const [page, param] = rawHash.split('/');
+      const decodedParam = param ? decodeURIComponent(param) : undefined;
+      const app = document.getElementById('app');
+
+      // Highlight active nav link
+      document.querySelectorAll('.nav-link').forEach(a => {
+        const isActive = a.getAttribute('data-nav') === page;
+        a.classList.toggle('text-vahini-blue', isActive);
+        a.classList.toggle('bg-vahini-bg', isActive);
+      });
+
+      if (page === 'home') app.innerHTML = renderHome();
+      else if (page === 'about') app.innerHTML = renderAbout();
+      else if (page === 'services') app.innerHTML = renderServices(decodedParam);
+      else if (page === 'industries') app.innerHTML = renderIndustries(decodedParam);
+      else if (page === 'experience') app.innerHTML = renderExperience();
+      else if (page === 'insights') app.innerHTML = renderInsights(decodedParam || 'All');
+      else if (page === 'careers') app.innerHTML = renderCareers();
+      else if (page === 'contact') app.innerHTML = renderContact(decodedParam || 'consultation');
+      else if (page === 'legal') app.innerHTML = renderLegal(decodedParam);
+      else app.innerHTML = render404();
+
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      bindPageInteractions();
+    }
+
+    function bindPageInteractions() {
+      // Roadmap Interactive Tabs
+      const roadmapDetail = document.getElementById('roadmap-detail');
+      if (roadmapDetail) {
+        const showStage = (idx) => {
+          const st = ROADMAP_STAGES[idx];
+          roadmapDetail.innerHTML = `
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-widest text-vahini-teal mb-1">Stage 0${st.step}</div>
+                <h3 class="text-2xl font-display font-bold mb-2">${st.title}</h3>
+                <p class="text-slate-200 max-w-2xl leading-relaxed">${st.summary}</p>
+              </div>
+              <ul class="space-y-2 shrink-0 bg-vahini-navy/60 p-5 rounded-2xl border border-white/10 min-w-[260px]">
+                ${st.bullets.map(b => `<li class="text-sm text-slate-100 flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-vahini-teal"></span>${b}</li>`).join('')}
+              </ul>
+            </div>`;
+        };
+        showStage(0);
+        document.querySelectorAll('.roadmap-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('.roadmap-btn').forEach(b => {
+              b.className = 'roadmap-btn text-left p-4 rounded-2xl border transition-all bg-white/5 border-white/15 text-slate-200 hover:bg-white/10';
+            });
+            btn.className = 'roadmap-btn text-left p-4 rounded-2xl border transition-all bg-vahini-teal text-vahini-navy border-vahini-teal font-semibold';
+            showStage(Number(btn.dataset.stage));
+          });
+        });
+      }
+
+      // Experience Filters
+      const expGrid = document.getElementById('exp-grid');
+      if (expGrid) {
+        const renderExpCards = (cat) => {
+          const items = cat === 'All' ? EXPERIENCE_DATA : EXPERIENCE_DATA.filter(i => i.category === cat);
+          expGrid.innerHTML = items.map(item => `
+            <div class="p-6 rounded-2xl bg-white border border-slate-200 flex flex-col">
+              <span class="inline-block self-start px-2.5 py-1 rounded-full bg-vahini-bg text-vahini-blue text-[11px] font-semibold mb-3">${item.category}</span>
+              <h3 class="font-display font-bold text-lg text-vahini-navy">${item.client}</h3>
+              <p class="text-xs font-semibold text-vahini-emerald mt-1">${item.scope}</p>
+              <p class="text-sm text-slate-800 font-medium mt-3">${item.scale}</p>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed flex-1">${item.detail}</p>
+            </div>`).join('');
+        };
+        renderExpCards('All');
+        document.querySelectorAll('.exp-filter-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            document.querySelectorAll('.exp-filter-btn').forEach(b => {
+              b.className = 'exp-filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all bg-white text-slate-700 border-slate-200 hover:border-vahini-blue';
+            });
+            btn.className = 'exp-filter-btn px-4 py-2 rounded-xl text-sm font-semibold border transition-all bg-vahini-navy text-white border-vahini-navy';
+            renderExpCards(btn.dataset.cat);
+          });
+        });
+      }
+
+      // Article / Checklist Modal
+      document.querySelectorAll('.open-article').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const art = INSIGHTS_DATA.find(a => a.id === Number(btn.dataset.article));
+          if (!art) return;
+          openModal(`
+            <span class="inline-block px-3 py-1 rounded-full bg-vahini-bg text-vahini-blue text-xs font-semibold mb-3">${art.type}</span>
+            <h2 class="text-2xl font-display font-bold text-vahini-navy mb-4">${art.title}</h2>
+            <p class="text-slate-600 leading-relaxed mb-6">${art.body}</p>
+            <div class="p-4 rounded-xl bg-vahini-bg border border-slate-200 text-xs text-slate-500">
+              Disclaimer: For general corporate awareness only. Always verify against applicable enacted laws and official notifications.
+            </div>
+          `);
+        });
+      });
+
+      // Careers Form
+      const careerForm = document.getElementById('career-form');
+      if (careerForm) {
+        careerForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          showToast('Application validated and recorded in demo mode.');
+          careerForm.reset();
+        });
+      }
+
+      // Consultation / Enquiry Form
+      const consultForm = document.getElementById('consultation-form');
+      if (consultForm) {
+        consultForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const expected = Number(consultForm.dataset.expected);
+          const got = Number(consultForm.captcha.value);
+          if (got !== expected) {
+            showToast('Security check answer is incorrect. Please try again.', 'error');
+            return;
+          }
+          const formType = consultForm.dataset.formtype;
+          const name = consultForm.name.value;
+          const company = consultForm.company.value;
+          const eventLog = {
+            event: 'generate_lead',
+            form_type: formType,
+            company_name: company,
+            service_selected: consultForm.service.value,
+            timestamp: new Date().toISOString()
+          };
+          document.getElementById('contact-form-wrapper').innerHTML = `
+            <div class="text-center py-8 space-y-4">
+              <div class="w-16 h-16 rounded-full bg-vahini-teal/20 text-vahini-emerald flex items-center justify-center mx-auto">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <h2 class="text-2xl font-display font-bold text-vahini-navy">Thank You, ${name}</h2>
+              <p class="text-sm text-slate-600 max-w-md mx-auto">Your <strong>${formType}</strong> for <strong>${company}</strong> has been validated. Our team will connect once backend email/CRM endpoints are linked.</p>
+              <div class="text-left bg-vahini-navy text-vahini-sky rounded-xl p-4 text-xs font-mono max-w-lg mx-auto overflow-x-auto">
+                <div class="text-slate-400 mb-1">// Simulated GA4 / CRM Conversion Event</div>
+                ${JSON.stringify(eventLog, null, 2)}
+              </div>
+              <a href="#home" class="inline-block mt-4 px-6 py-2.5 rounded-xl bg-vahini-navy text-white text-sm font-semibold hover:bg-vahini-blue">Return to Home</a>
+            </div>`;
+          showToast('Enquiry submitted successfully.');
+        });
+      }
+    }
+
+    window.addEventListener('hashchange', router);
+    window.addEventListener('load', router);
+  </script>
+</body>
+</html>
