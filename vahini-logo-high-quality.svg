@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
+  <title id="title">VAHINI Consulting Services Private Limited</title>
+  <desc id="desc">Navy and blue corporate logo with people, handshake and circuit accents.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1745B8"/><stop offset="1" stop-color="#2464E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="620" rx="28" fill="#FFFFFF"/>
+  <!-- Emblem -->
+  <g transform="translate(72 70)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 185 A190 190 0 0 1 445 185" fill="none" stroke="#10285F" stroke-width="16"/>
+    <path d="M90 350 A190 190 0 0 0 145 410 M430 350 A190 190 0 0 1 375 410" fill="none" stroke="#10285F" stroke-width="15"/>
+    <!-- people -->
+    <g fill="#10285F">
+      <circle cx="205" cy="120" r="25"/><circle cx="260" cy="105" r="29"/><circle cx="315" cy="120" r="25"/>
+      <path d="M166 178 Q166 142 205 142 Q244 142 244 178 L244 195 L166 195Z"/>
+      <path d="M214 177 Q214 135 260 135 Q306 135 306 177 L306 195 L214 195Z"/>
+      <path d="M276 178 Q276 142 315 142 Q354 142 354 178 L354 195 L276 195Z"/>
+      <path d="M253 147 L260 162 L267 147 L264 179 L256 179Z" fill="#FFFFFF"/>
+    </g>
+    <!-- circuit traces -->
+    <g fill="none" stroke="#10285F" stroke-width="7">
+      <path d="M70 210 H22 L0 190 H-28"/><path d="M65 245 H5 L-18 225 H-42"/>
+      <path d="M72 280 H18 L-5 300 H-30"/><path d="M440 210 H488 L510 190 H538"/>
+      <path d="M445 245 H505 L528 225 H552"/><path d="M438 280 H492 L515 300 H540"/>
+    </g>
+    <g fill="#FFFFFF" stroke="#10285F" stroke-width="7">
+      <circle cx="-30" cy="190" r="9"/><circle cx="-42" cy="225" r="9"/><circle cx="-30" cy="300" r="9"/>
+      <circle cx="540" cy="190" r="9"/><circle cx="552" cy="225" r="9"/><circle cx="540" cy="300" r="9"/>
+    </g>
+    <!-- handshake / sleeves -->
+    <path d="M60 205 L145 242 L126 315 L58 286 Q40 260 60 205Z" fill="#10285F"/>
+    <path d="M450 205 L365 242 L384 315 L452 286 Q470 260 450 205Z" fill="url(#blue)"/>
+    <path d="M132 245 L188 270 Q208 250 230 260 L260 275 Q280 260 300 273 L382 315 L345 357 Q332 370 315 359 L275 335 L251 357 Q235 369 220 355 L201 342 Q184 352 169 337 L145 317Z" fill="#10285F"/>
+    <path d="M190 271 L222 290 Q238 299 250 286 L268 273 Q282 264 297 273 L345 305" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+    <path d="M222 290 L200 315 Q190 328 202 338 Q214 348 226 336 L249 313 M249 313 L280 342 Q292 353 304 341 Q315 330 303 319 L276 295 M276 295 L313 326 Q326 337 338 324 Q349 312 336 300" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+  </g>
+  <!-- wordmark -->
+  <g text-anchor="middle">
+    <text x="1050" y="275" fill="#10285F" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="8">VAHINI</text>
+    <text x="1050" y="365" fill="#1C50C2" font-family="Georgia, 'Times New Roman', serif" font-size="59" font-weight="700" letter-spacing="2">CONSULTING SERVICES</text>
+    <path d="M650 430 H790 M1310 430 H1450" stroke="#10285F" stroke-width="5" stroke-linecap="round"/>
+    <text x="1050" y="451" fill="#10285F" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" letter-spacing="7">PRIVATE LIMITED</text>
+  </g>
+</svg>
